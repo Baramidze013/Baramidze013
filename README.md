@@ -5,6 +5,7 @@
 ## 🛠️ ტექნოლოგიები
 - **Languages:** HTML, CSS, JavaScript
 - **Tools:** Git, GitHub, VS Code
+- **Interests:** Web Development, Game Modding.
 
 ## 🚀 პროექტები
 - **[JavaScript Map & Pathfinding Project](https://github.com/Baramidze013/Baramidze013)**: მოძრაობის, კოლიზიებისა და დაბრკოლებების გვერდის ავლის ლოგიკა JavaScript-ში
