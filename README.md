@@ -13,14 +13,3 @@
 ## 📫 კონტაქტი
 - **GitHub:** https://github.com/Baramidze013
 - **Email:** giobaramidze013@gmail.com
-```
-
----
-
-### შემდეგი ნაბიჯები, რომ დავალება ბოლომდე მიიყვანო:
-1. დააჭირე **Commit changes** GitHub-ზე.
-2. გახსენი ტერმინალი (ან Git Bash / VS Code ტერმინალი) და გაუშვი:
-
-```bash
-git clone https://github.com/Baramidze013/Baramidze013.git
-cd Baramidze013
